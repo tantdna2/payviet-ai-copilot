@@ -1,0 +1,66 @@
+{
+  "revision": "1f0b86777ae297b658f65d68c077bff8b42bcc75",
+  "source": "docs/benchmarks/m2_dev_rag_ablation.json",
+  "split": "dev",
+  "queries": 40,
+  "documents": 40,
+  "clauses": 240,
+  "modes": {
+    "bm25": {
+      "core": {
+        "cases": 20,
+        "mrr_at_5": 0.561667,
+        "ndcg_at_5": 0.519074,
+        "recall_at_5": 0.591667
+      },
+      "policy_judged": {
+        "cases": 34,
+        "mrr_at_5": 0.330392,
+        "ndcg_at_5": 0.305338,
+        "recall_at_5": 0.348039
+      }
+    },
+    "dense": {
+      "core": {
+        "cases": 20,
+        "mrr_at_5": 0.376667,
+        "ndcg_at_5": 0.442826,
+        "recall_at_5": 0.658333
+      },
+      "policy_judged": {
+        "cases": 34,
+        "mrr_at_5": 0.253431,
+        "ndcg_at_5": 0.306415,
+        "recall_at_5": 0.47549
+      }
+    },
+    "hybrid": {
+      "core": {
+        "cases": 20,
+        "mrr_at_5": 0.6725,
+        "ndcg_at_5": 0.667091,
+        "recall_at_5": 0.758333
+      },
+      "policy_judged": {
+        "cases": 34,
+        "mrr_at_5": 0.417647,
+        "ndcg_at_5": 0.42363,
+        "recall_at_5": 0.504902
+      }
+    },
+    "hybrid_rerank": {
+      "core": {
+        "cases": 20,
+        "mrr_at_5": 0.730833,
+        "ndcg_at_5": 0.725342,
+        "recall_at_5": 0.775
+      },
+      "policy_judged": {
+        "cases": 34,
+        "mrr_at_5": 0.437255,
+        "ndcg_at_5": 0.439339,
+        "recall_at_5": 0.485294
+      }
+    }
+  }
+}
