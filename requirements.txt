@@ -1,0 +1,2 @@
+# Only dependency for the deterministic CPU demo and tests
+pydantic==2.11.10
