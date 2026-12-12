@@ -8,8 +8,8 @@ I built PayViet after my internship to explore these questions. **Run the retrie
 
 | Customer portal · 25 s | Investigation desk · 41 s |
 |---|---|
-| [![Customer submits a payment inquiry](media/customer.png)](media/m10-customer.webm) | [![Supervisor opens the matching case](media/desk.png)](media/m10-desk.webm) |
-| [Full recording](media/m10-customer.webm) | [Full recording](media/m10-desk.webm) |
+| [![Customer submits a payment inquiry](media/customer.png)](media/customer.mp4) | [![Supervisor opens the matching case](media/desk.png)](media/desk.mp4) |
+| [MP4](media/customer.mp4) · [Original WebM](media/m10-customer.webm) | [MP4](media/desk.mp4) · [Original WebM](media/m10-desk.webm) |
 
 <details>
 <summary>Watch both accelerated previews on GitHub</summary>
@@ -24,7 +24,7 @@ The desk reviews evidence and the proposed response. The full desk recording beg
 
 </details>
 
-For full playback, [download the ZIP](https://github.com/tantdna2/payviet-ai-copilot/archive/refs/heads/main.zip), extract it and open [media/watch.html](media/watch.html) locally in Chrome or Edge. It reads both original WebM files from disk.
+For full playback, [download the ZIP](https://github.com/tantdna2/payviet-ai-copilot/archive/refs/heads/main.zip), extract it and open [media/watch.html](media/watch.html) locally in Chrome or Edge. It plays the MP4 copies from disk with no server or external services.
 
 ## Run the retriever
 
